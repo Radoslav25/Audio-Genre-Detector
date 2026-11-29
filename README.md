@@ -1,5 +1,5 @@
-# ML-aaignment-2
-ML aaignment 2
+# ML-asignment-2
+ML asignment 2
 
 A) This project can be run in two distinct modes: 
 
