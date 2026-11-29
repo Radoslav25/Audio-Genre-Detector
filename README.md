@@ -29,3 +29,6 @@ Method 2:
 2. Run RuccoBeatsAPI
 - Mainly for demonstration.
 - API Constraint: This method uses the Reccobeats API (Spotify no longer allows developers to use their Web API) and is limited to MP3 files under 5MB. The Reccobeats API also truncates audio analysis to the first 30 seconds, leading to a significant drop in accuracy because the features are not consistent with the full-song features used for training. For instance, a Pop or Rap song might feature a guitar only in the first 30 seconds; because the model is forced to analyze only this segment, it could incorrectly extract high 'acousticness' and 'instrumentalness' features, leading to a wrong classification like Country or Folk, even if the majority of the song is neither.
+
+
+https://github.com/676647/ML-aaignment-2/tree/main
